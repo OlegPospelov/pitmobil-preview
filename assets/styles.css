@@ -508,6 +508,12 @@ ol {
   font-weight: 800;
   color: var(--ink-2);
 }
+.hero-card-a .hero-card-label {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  text-align: right;
+}
 .hero-card-label b {
   color: var(--ink);
   font-size: 13px;
