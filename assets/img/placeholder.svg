@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f2f1ea"/>
+  <circle cx="400" cy="330" r="92" fill="#eeeeff"/>
+  <g fill="none" stroke="#3939ff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M350 330h100v54H350zM400 384v26M366 410h68"/>
+    <path d="M366 452a34 34 0 0 0 34 28h18"/>
+    <path d="M430 330h34a24 24 0 0 1 24 24v22"/>
+  </g>
+  <text x="400" y="560" text-anchor="middle" font-family="Manrope, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#15151f">Foto en tienda</text>
+  <text x="400" y="604" text-anchor="middle" font-family="Manrope, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#72727f">Pregúntanos por el modelo exacto</text>
+</svg>
